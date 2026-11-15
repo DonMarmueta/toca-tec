@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>TOCA.tec</title>
+    <meta name="description" content="Vinheta TOCA.tec.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:title" content="TOCA.tec">
+    <meta property="og:description" content="Vinheta TOCA.tec.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://i.ytimg.com/vi/JauSmTxKgkA/maxresdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>
+      :root {
+        color-scheme: dark;
+        --paper: #f4efe6;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #000;
+        overflow: hidden;
+      }
+
+      .stage {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      .stage iframe {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 100vw !important;
+        height: 56.25vw !important;
+        min-width: 177.78dvh !important;
+        min-height: 100dvh !important;
+        max-width: none !important;
+        transform: translate(-50%, -50%);
+        border: 0;
+        pointer-events: none;
+      }
+
+      .som {
+        position: fixed;
+        z-index: 2;
+        left: 50%;
+        bottom: max(1.25rem, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        border: 0;
+        border-radius: 999px;
+        padding: 0.72rem 1.05rem;
+        background: rgba(20, 20, 20, 0.55);
+        color: var(--paper);
+        font: 600 0.78rem/1 "Segoe UI", sans-serif;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        cursor: pointer;
+        backdrop-filter: blur(10px);
+      }
+
+      .som[aria-pressed="true"] {
+        opacity: 0.45;
+      }
+
+      .som:hover,
+      .som:focus-visible {
+        opacity: 1;
+      }
+
+      .som:focus-visible {
+        outline: 2px solid var(--paper);
+        outline-offset: 3px;
+      }
+
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="sr">TOCA.tec</h1>
+    <div class="stage">
+      <iframe
+        id="player"
+        title="Vinheta TOCA.tec"
+        src="https://www.youtube-nocookie.com/embed/JauSmTxKgkA?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=JauSmTxKgkA&amp;controls=0&amp;modestbranding=1&amp;rel=0&amp;playsinline=1&amp;disablekb=1&amp;iv_load_policy=3&amp;fs=0&amp;cc_load_policy=0&amp;enablejsapi=1"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+    </div>
+    <button class="som" id="som" type="button" aria-pressed="false">Ativar som</button>
+    <script>
+      const button = document.getElementById("som");
+      let player = null;
+      let pending = false;
+
+      function paint(on) {
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+        button.textContent = on ? "Silenciar" : "Ativar som";
+      }
+
+      function toggle() {
+        if (!player || typeof player.isMuted !== "function") {
+          pending = true;
+          return;
+        }
+        if (player.isMuted()) {
+          player.unMute();
+          player.setVolume(100);
+          player.playVideo();
+          paint(true);
+        } else {
+          player.mute();
+          paint(false);
+        }
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        player = new YT.Player("player", {
+          events: {
+            onReady(event) {
+              event.target.mute();
+              event.target.playVideo();
+              if (pending) {
+                pending = false;
+                event.target.unMute();
+                event.target.setVolume(100);
+                paint(true);
+              }
+            },
+            onStateChange(event) {
+              if (event.data === YT.PlayerState.ENDED) {
+                event.target.playVideo();
+              }
+            }
+          }
+        });
+      };
+
+      button.addEventListener("click", toggle);
+
+      const api = document.createElement("script");
+      api.src = "https://www.youtube.com/iframe_api";
+      document.head.appendChild(api);
+    </script>
+  </body>
+</html>
