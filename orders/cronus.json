@@ -1,0 +1,85 @@
+{
+  "slug": "cronus",
+  "aliases": [
+    "0023-2026-12"
+  ],
+  "orderNumber": "0023 - 2026/12",
+  "clientName": "Cronus Fluidos Industriais",
+  "product": "4× Skimmer de correia JGY-20 preto + logo colorido",
+  "productDetail": "Quatro unidades do skimmer JGY-20 em impressão 3D, corpo na cor preta (1 cor), com logo colorido da Cronus Fluidos Industriais, conforme arte aprovada.",
+  "passwordHash": "35e770a71196cc888a686369f428619f94058732a67209e8084fff143bba4054",
+  "passwordAlgo": "SHA-256",
+  "currentStageId": "confirmado",
+  "lastUpdated": "2026-12-10",
+  "scheduleNote": "Prazo de produção a combinar. Pagamento: R$ 2.950,00 em 28 dias a partir do envio (ou entrada PIX + saldo).",
+  "milestones": [
+    {
+      "label": "Pedido fechado / confirmado",
+      "date": "2026-12-10",
+      "done": true
+    },
+    {
+      "label": "Arte do logo aprovada",
+      "date": "2026-12-10",
+      "done": true
+    },
+    {
+      "label": "Início da produção",
+      "date": null,
+      "done": false
+    },
+    {
+      "label": "Envio",
+      "date": null,
+      "done": false
+    },
+    {
+      "label": "Pagamento (28 dias após envio)",
+      "date": null,
+      "done": false
+    }
+  ],
+  "stages": [
+    {
+      "id": "confirmado",
+      "title": "Pedido confirmado",
+      "summary": "Pedido 0023 - 2026/12 fechado em 10/12/2026. Condições comerciais confirmadas.",
+      "photos": [
+        {
+          "src": "/orders/cronus/media/referencia-jgy20.jpg",
+          "caption": "Referência do modelo JGY-20 (unidade de demonstração)."
+        }
+      ]
+    },
+    {
+      "id": "criacao",
+      "title": "Criação / personalização",
+      "summary": "Ajuste de arte e preparação do logo colorido para as quatro unidades pretas.",
+      "photos": []
+    },
+    {
+      "id": "producao",
+      "title": "Produção",
+      "summary": "Impressão 3D dos corpos pretos e peças do skimmer.",
+      "photos": []
+    },
+    {
+      "id": "montagem",
+      "title": "Montagem",
+      "summary": "Montagem mecânica, correia, motor e aplicação do logo.",
+      "photos": []
+    },
+    {
+      "id": "embalagem",
+      "title": "Embalagem",
+      "summary": "Proteção e embalagem das quatro unidades para envio.",
+      "photos": []
+    },
+    {
+      "id": "enviado",
+      "title": "Enviado",
+      "summary": "Pedido despachado. Código de rastreio e data de envio aparecerão aqui.",
+      "photos": []
+    }
+  ]
+}
