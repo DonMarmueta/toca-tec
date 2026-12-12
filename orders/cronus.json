@@ -9,8 +9,8 @@
   "productDetail": "Quatro unidades do skimmer JGY-20 em impressão 3D, corpo na cor preta (1 cor), com logo colorido da Cronus Fluidos Industriais, conforme arte aprovada.",
   "passwordHash": "35e770a71196cc888a686369f428619f94058732a67209e8084fff143bba4054",
   "passwordAlgo": "SHA-256",
-  "currentStageId": "confirmado",
-  "lastUpdated": "2026-12-10",
+  "currentStageId": "teste-filamento",
+  "lastUpdated": "2026-12-12",
   "scheduleNote": "Prazo de produção a combinar. Pagamento: R$ 2.950,00 em 28 dias a partir do envio (ou entrada PIX + saldo).",
   "milestones": [
     {
@@ -20,8 +20,13 @@
     },
     {
       "label": "Arte do logo aprovada",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "done": true
+    },
+    {
+      "label": "Teste de filamento base",
+      "date": "2026-12-12",
+      "done": false
     },
     {
       "label": "Início da produção",
@@ -54,7 +59,18 @@
     {
       "id": "criacao",
       "title": "Criação / personalização",
-      "summary": "Ajuste de arte e preparação do logo colorido para as quatro unidades pretas.",
+      "summary": "Ajuste de arte e preparação do logo colorido para as quatro unidades pretas. Arte aprovada em 12/12/2026.",
+      "photos": [
+        {
+          "src": "/orders/cronus/media/arte-logo-aprovada.png",
+          "caption": "Arte / logo colorido aprovado (CRONUS Fluidos Industriais) sobre base preta."
+        }
+      ]
+    },
+    {
+      "id": "teste-filamento",
+      "title": "Teste de filamento base",
+      "summary": "Teste do preto como textura, umidade, espessura e comportamento do filamento base da estrutura.",
       "photos": []
     },
     {

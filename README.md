@@ -41,7 +41,7 @@ Cole o hex em `orders/<slug>.json` → `passwordHash` e faça commit + deploy.
 ### Como o agente atualiza um pedido
 
 1. **Dados** — edite `orders/<slug>.json` (ex.: `orders/cronus.json`):
-   - `currentStageId` — um de: `confirmado`, `criacao`, `producao`, `montagem`, `embalagem`, `enviado`
+   - `currentStageId` — um de: `confirmado`, `criacao`, `teste-filamento`, `producao`, `montagem`, `embalagem`, `enviado`
    - `lastUpdated` — data ISO `YYYY-MM-DD`
    - `stages[].summary` e `stages[].photos` — texto e fotos da etapa
    - `milestones` — marque `done` / preencha `date` conforme o orçamento
