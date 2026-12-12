@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /skimmer/
+Disallow: /pedido/
+Disallow: /orders/
+
