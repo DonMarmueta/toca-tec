@@ -108,9 +108,10 @@
     milestones.innerHTML = "";
     (order.milestones || []).forEach((m) => {
       const li = document.createElement("li");
+      const when = m.dateLabel || (m.date ? formatDate(m.date) : "A definir");
       li.innerHTML = `
         <span class="${m.done ? "done" : "pending"}">${m.label}</span>
-        <span>${m.date ? formatDate(m.date) : "A definir"}</span>
+        <span>${when}</span>
       `;
       milestones.appendChild(li);
     });

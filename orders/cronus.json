@@ -11,7 +11,7 @@
   "passwordAlgo": "SHA-256",
   "currentStageId": "teste-filamento",
   "lastUpdated": "2026-12-12",
-  "scheduleNote": "Prazo de produção a combinar. Pagamento: R$ 2.950,00 em 28 dias a partir do envio (ou entrada PIX + saldo).",
+  "scheduleNote": "Prazo de entrega: a combinar. Previsão de produção: 17/12/2026. Valor: R$ 2.850,00 à vista (até 18/12/2026).",
   "milestones": [
     {
       "label": "Pedido fechado / confirmado",
@@ -24,23 +24,52 @@
       "done": true
     },
     {
-      "label": "Teste de filamento base",
-      "date": "2026-12-12",
+      "label": "Partes comuns",
+      "date": null,
+      "dateLabel": "Pronta entrega",
+      "done": true
+    },
+    {
+      "label": "Partes personalizadas",
+      "date": "2026-12-15",
       "done": false
     },
     {
-      "label": "Início da produção",
-      "date": null,
+      "label": "Montagem",
+      "date": "2026-12-16",
       "done": false
     },
     {
-      "label": "Envio",
-      "date": null,
+      "label": "Teste",
+      "date": "2026-12-16",
+      "dateLabel": "16 e 17/12/2026",
       "done": false
     },
     {
-      "label": "Pagamento (28 dias após envio)",
+      "label": "Previsão de produção",
+      "date": "2026-12-17",
+      "done": false
+    },
+    {
+      "label": "Embalagem e expedição",
+      "date": "2026-12-17",
+      "done": false
+    },
+    {
+      "label": "Correios",
+      "date": "2026-12-18",
+      "done": false
+    },
+    {
+      "label": "Valor à vista",
+      "date": "2026-12-18",
+      "dateLabel": "R$ 2.850,00 (até 18/12/2026)",
+      "done": false
+    },
+    {
+      "label": "Prazo de entrega",
       "date": null,
+      "dateLabel": "A combinar",
       "done": false
     }
   ],
@@ -70,31 +99,31 @@
     {
       "id": "teste-filamento",
       "title": "Teste de filamento base",
-      "summary": "Teste do preto como textura, umidade, espessura e comportamento do filamento base da estrutura.",
+      "summary": "Teste do preto como textura, umidade, espessura e comportamento do filamento base da estrutura. Janela de teste: 16 e 17/12/2026.",
       "photos": []
     },
     {
       "id": "producao",
       "title": "Produção",
-      "summary": "Impressão 3D dos corpos pretos e peças do skimmer.",
+      "summary": "Impressão 3D dos corpos pretos e peças do skimmer. Previsão de produção: 17/12/2026. Partes personalizadas: 15/12/2026; partes comuns: pronta entrega.",
       "photos": []
     },
     {
       "id": "montagem",
       "title": "Montagem",
-      "summary": "Montagem mecânica, correia, motor e aplicação do logo.",
+      "summary": "Montagem mecânica, correia, motor e aplicação do logo. Prevista para 16/12/2026.",
       "photos": []
     },
     {
       "id": "embalagem",
       "title": "Embalagem",
-      "summary": "Proteção e embalagem das quatro unidades para envio.",
+      "summary": "Proteção e embalagem das quatro unidades para envio. Embalagem e expedição: 17/12/2026; Correios: 18/12/2026.",
       "photos": []
     },
     {
       "id": "enviado",
       "title": "Enviado",
-      "summary": "Pedido despachado. Código de rastreio e data de envio aparecerão aqui.",
+      "summary": "Pedido despachado. Previsão Correios: 18/12/2026. Prazo de entrega final: a combinar.",
       "photos": []
     }
   ]
