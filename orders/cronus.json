@@ -9,7 +9,7 @@
   "productDetail": "Quatro unidades do skimmer JGY-20 em impressão 3D, corpo na cor preta (1 cor), com logo colorido da Cronus Fluidos Industriais, conforme arte aprovada.",
   "passwordHash": "35e770a71196cc888a686369f428619f94058732a67209e8084fff143bba4054",
   "passwordAlgo": "SHA-256",
-  "currentStageId": "teste-filamento",
+  "currentStageId": "producao",
   "lastUpdated": "2026-12-12",
   "scheduleNote": "Prazo de entrega: a combinar. Previsão de produção: 17/12/2026. Valor: R$ 2.850,00 à vista (até 18/12/2026).",
   "milestones": [
@@ -21,6 +21,12 @@
     {
       "label": "Arte do logo aprovada",
       "date": "2026-12-12",
+      "done": true
+    },
+    {
+      "label": "Teste de filamento base",
+      "date": "2026-12-12",
+      "dateLabel": "OK — tampa externa modelo",
       "done": true
     },
     {
@@ -41,9 +47,9 @@
     },
     {
       "label": "Teste",
-      "date": "2026-12-16",
-      "dateLabel": "16 e 17/12/2026",
-      "done": false
+      "date": "2026-12-12",
+      "dateLabel": "OK — 12/12/2026 (janela 16–17/12)",
+      "done": true
     },
     {
       "label": "Previsão de produção",
@@ -99,8 +105,17 @@
     {
       "id": "teste-filamento",
       "title": "Teste de filamento base",
-      "summary": "Teste do preto como textura, umidade, espessura e comportamento do filamento base da estrutura. Janela de teste: 16 e 17/12/2026.",
-      "photos": []
+      "summary": "Teste do preto como textura, umidade, espessura e comportamento do filamento base da estrutura. Resultado: OK — tampa externa modelo (face com logo e face interna).",
+      "photos": [
+        {
+          "src": "/orders/cronus/media/tampa-face-externa-logo.jpg",
+          "caption": "Tampa externa modelo — face externa com logo (OK)."
+        },
+        {
+          "src": "/orders/cronus/media/tampa-face-interna.png",
+          "caption": "Tampa externa modelo — face interna sem logo (OK)."
+        }
+      ]
     },
     {
       "id": "producao",
