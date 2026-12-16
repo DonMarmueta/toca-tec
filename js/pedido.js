@@ -79,14 +79,21 @@
       const photosHtml =
         stage.photos && stage.photos.length
           ? `<div class="gallery">${stage.photos
-              .map(
-                (p) => `<figure>
-                  <a href="${p.src}" target="_blank" rel="noopener noreferrer">
+              .map((p) => {
+                const isVideo =
+                  p.type === "video" || /\.mp4($|\?)/i.test(p.src || "");
+                const media = isVideo
+                  ? `<video src="${p.src}" poster="${p.fallback || ""}" autoplay muted loop playsinline controls preload="metadata">
+                      ${p.fallback ? `<img src="${p.fallback}" alt="${p.caption || stage.title}">` : ""}
+                    </video>`
+                  : `<a href="${p.src}" target="_blank" rel="noopener noreferrer">
                     <img src="${p.src}" alt="${p.caption || stage.title}" loading="lazy">
-                  </a>
+                  </a>`;
+                return `<figure>
+                  ${media}
                   <figcaption>${p.caption || ""}</figcaption>
-                </figure>`
-              )
+                </figure>`;
+              })
               .join("")}</div>`
           : isCurrent
             ? `<p class="empty">Fotos desta etapa em breve.</p>`

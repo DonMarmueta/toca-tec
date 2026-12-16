@@ -10,7 +10,7 @@
   "passwordHash": "35e770a71196cc888a686369f428619f94058732a67209e8084fff143bba4054",
   "passwordAlgo": "SHA-256",
   "currentStageId": "montagem",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "scheduleNote": "Prazo de entrega: a combinar. Previsão de produção: 17/12/2026. Valor: R$ 2.850,00 à vista (até 18/12/2026).",
   "milestones": [
     {
@@ -134,8 +134,15 @@
     {
       "id": "montagem",
       "title": "Montagem",
-      "summary": "Montagem mecânica, correia, motor e aplicação do logo. Dia 15/12/2026: acabamento nas peças personalizadas + montagem.",
-      "photos": []
+      "summary": "Montagem mecânica, correia, motor e aplicação do logo. Dia 15/12/2026: acabamento nas peças personalizadas + montagem. Teste/montagem — motor girando com logo Cronus.",
+      "photos": [
+        {
+          "src": "/orders/cronus/media/montagem-motor-logo.mp4",
+          "fallback": "/orders/cronus/media/montagem-motor-logo.gif",
+          "type": "video",
+          "caption": "Teste/montagem — motor girando com logo Cronus."
+        }
+      ]
     },
     {
       "id": "embalagem",

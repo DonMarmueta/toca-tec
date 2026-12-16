@@ -52,6 +52,7 @@ Cole o hex em `orders/<slug>.json` → `passwordHash` e faça commit + deploy.
      "caption": "Impressão do corpo preto — unidade 1"
    }
    ```
+   Vídeos curtos: use `.mp4` (H.264) como `src` e, se quiser, um `.gif` menor em `fallback`. Não publique originais grandes (dezenas de MB).
 3. **Novo pedido** — copie o JSON do Cronus, ajuste slug/campos, crie `skimmer/<slug>/index.html` (mesmo HTML, só mude `data-order` / `data-order-url`) e, se quiser, um alias em `pedido/<numero>/index.html`.
 4. **Publicar** — commit na branch, merge/deploy Cloudflare do projeto `toca-tec` (já ligado a este repo). Não é preciso inventar credenciais no chat: o deploy segue o pipeline Cloudflare já configurado no projeto Pages/Workers.
 
